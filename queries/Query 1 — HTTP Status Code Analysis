@@ -1,1 +1,7 @@
+SELECT
+    elb_status_code,
+    COUNT(*) AS total_requests
+FROM alb_analysis.alb_logs
+GROUP BY elb_status_code
+ORDER BY elb_status_code;
 
